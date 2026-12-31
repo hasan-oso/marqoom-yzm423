@@ -1,4 +1,4 @@
-# Marqoom (مرقوم)
+# Marqoom
 
 Ezber okumayı dinleyip hatalı görünen kelimeleri işaretleyen, akışlı konuşma tanımaya dayalı bir çalışma.
 YZM423 Büyük Dil Modelleri dersi final projesi · Hasan Oso

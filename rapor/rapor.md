@@ -1,6 +1,6 @@
 # Ezber Okumada Kelime Hatalarını Bulmak İçin Akışlı Konuşma Tanıma
 
-Uygulama adı: Marqoom (مرقوم)
+Uygulama adı: Marqoom
 
 YZM423 Büyük Dil Modelleri · Final Projesi Raporu
 Hasan Oso
