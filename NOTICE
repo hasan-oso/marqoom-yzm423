@@ -1,0 +1,17 @@
+Marqoom: YZM423 final projesi
+Copyright 2026 Hasan Oso
+Defter kodu Apache License 2.0 altındadır (LICENSE).
+
+Atıflar
+
+Bu depoda ses kaydı, veri kümesi veya üçüncü taraf kaynak kodu barındırılmaz. Aşağıdakiler kullanılan veya anılan kaynaklardır.
+
+1. ClArTTS: A. Kulkarni, A. Kulkarni, S. A. M. Shatnawi, H. Aldarmaki, "ClArTTS: An Open-Source Classical Arabic Text-to-Speech Corpus", Interspeech 2023.
+   Lisans: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). https://huggingface.co/datasets/MBZUAI/ClArTTS
+   Değişiklik: öğretici defterde bir alt küme seçilir, 16 kHz'e indirilir ve metinden harf ve hareke dışındaki işaretler çıkarılır.
+
+2. Tanzil Quran Text (Uthmani, v1.1), © Tanzil Project, https://tanzil.net. Lisans: CC BY 3.0, harfi harfine kopyalama koşuluyla.
+   Metin bu depoda yer almaz; raporda anlatılan gerçek sistemde kullanılmıştır.
+
+3. k2-fsa/icefall, Apache License 2.0, https://github.com/k2-fsa/icefall
+   Dosyaları bu depoda yer almaz; raporda anlatılan gerçek model bu koddaki Zipformer2 kodlayıcısına dayanır.
